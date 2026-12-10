@@ -4,9 +4,15 @@
 venv/
 env/
 
-# Системные папки PyCharm
+# IDE и кэш
 .idea/
+.vscode/
 __pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
 
-# Тяжелые модели и датасеты
+# Тяжёлые веса моделей и архивы
 *.h5
+*.keras
+*.zip
